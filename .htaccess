@@ -1,0 +1,4 @@
+<Files ".ht*">
+Require all denied
+</Files>
+Options -Indexes

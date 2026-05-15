@@ -1,0 +1,812 @@
+/* =========================================================
+   TRIPGENIUS AURORA LUXE UI
+   Clean Ultra Visible Modern Interface
+   ========================================================= */
+
+:root{
+
+  /* COLORS */
+
+  --tg-bg:#0b1020;
+  --tg-bg-2:#151c34;
+
+  --tg-card:#ffffff;
+  --tg-card-2:#f8fafc;
+
+  --tg-primary:#4f46e5;
+  --tg-secondary:#06b6d4;
+  --tg-accent:#f43f5e;
+
+  --tg-text:#111827;
+  --tg-text-light:#ffffff;
+  --tg-muted:#475569;
+
+  --tg-border:#dbe4ff;
+
+  --tg-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+
+  --tg-shadow-hover:
+    0 25px 60px rgba(79,70,229,.18);
+
+  --tg-radius:24px;
+
+}
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:
+    'Sora',
+    sans-serif;
+
+  background:
+    linear-gradient(
+      180deg,
+      #eef2ff 0%,
+      #f8fbff 100%
+    );
+
+  color:var(--tg-text);
+
+  overflow-x:hidden;
+
+}
+
+/* =========================================================
+   BEAUTIFUL BACKGROUND
+   ========================================================= */
+
+body::before{
+
+  content:'';
+
+  position:fixed;
+
+  top:-200px;
+  left:-100px;
+
+  width:500px;
+  height:500px;
+
+  border-radius:50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(79,70,229,.18),
+      transparent 70%
+    );
+
+  z-index:-1;
+
+}
+
+body::after{
+
+  content:'';
+
+  position:fixed;
+
+  bottom:-200px;
+  right:-100px;
+
+  width:500px;
+  height:500px;
+
+  border-radius:50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(6,182,212,.15),
+      transparent 70%
+    );
+
+  z-index:-1;
+
+}
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#e0e7ff;
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:
+    linear-gradient(
+      180deg,
+      var(--tg-primary),
+      var(--tg-secondary)
+    );
+
+  border-radius:999px;
+
+}
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.tg-navbar{
+
+  position:sticky;
+  top:0;
+
+  z-index:999;
+
+  background:
+    rgba(255,255,255,.85);
+
+  backdrop-filter:blur(18px);
+
+  border-bottom:
+    1px solid rgba(0,0,0,.05);
+
+  padding:1rem 0;
+
+}
+
+.tg-navbar .navbar-brand{
+
+  font-size:1.7rem;
+
+  font-weight:900;
+
+  color:var(--tg-primary) !important;
+
+  letter-spacing:-1px;
+
+}
+
+.tg-navbar .nav-link{
+
+  color:#1e293b !important;
+
+  font-weight:700;
+
+  margin-left:14px;
+
+  transition:.3s ease;
+
+  position:relative;
+
+}
+
+.tg-navbar .nav-link:hover{
+
+  color:var(--tg-primary) !important;
+
+  transform:translateY(-2px);
+
+}
+
+.tg-navbar .nav-link::after{
+
+  content:'';
+
+  position:absolute;
+
+  left:0;
+  bottom:-8px;
+
+  width:0;
+
+  height:3px;
+
+  border-radius:999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--tg-primary),
+      var(--tg-secondary)
+    );
+
+  transition:.3s ease;
+
+}
+
+.tg-navbar .nav-link:hover::after{
+  width:100%;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
+.tg-hero{
+
+  position:relative;
+
+  overflow:hidden;
+
+  padding:130px 0 170px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #312e81 0%,
+      #4338ca 45%,
+      #06b6d4 100%
+    );
+
+  border-radius:
+    0 0 50px 50px;
+
+}
+
+.tg-hero::before{
+
+  content:'';
+
+  position:absolute;
+
+  width:600px;
+  height:600px;
+
+  border-radius:50%;
+
+  background:
+    rgba(255,255,255,.08);
+
+  top:-250px;
+  right:-180px;
+
+}
+
+.tg-hero::after{
+
+  content:'';
+
+  position:absolute;
+
+  width:350px;
+  height:350px;
+
+  border-radius:50%;
+
+  background:
+    rgba(255,255,255,.05);
+
+  bottom:-120px;
+  left:-100px;
+
+}
+
+.tg-hero h1{
+
+  font-size:5rem;
+
+  line-height:1;
+
+  font-weight:900;
+
+  color:#fff;
+
+  letter-spacing:-3px;
+
+  margin-bottom:24px;
+
+}
+
+.tg-hero .lead{
+
+  color:
+    rgba(255,255,255,.92);
+
+  font-size:1.2rem;
+
+  max-width:650px;
+
+  line-height:1.8;
+
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn-primary{
+
+  border:none;
+
+  border-radius:18px;
+
+  padding:1rem 2rem;
+
+  font-weight:800;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff,
+      #f8fafc
+    );
+
+  color:var(--tg-primary);
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,.18);
+
+  transition:.3s ease;
+
+}
+
+.btn-primary:hover{
+
+  transform:
+    translateY(-4px)
+    scale(1.03);
+
+}
+
+.btn-darkglass{
+
+  background:
+    rgba(255,255,255,.12);
+
+  border:
+    1px solid rgba(255,255,255,.2);
+
+  color:#fff;
+
+  backdrop-filter:blur(12px);
+
+}
+
+/* =========================================================
+   SEARCH CARD
+   ========================================================= */
+
+.tg-search-card{
+
+  position:relative;
+
+  margin-top:-80px;
+
+  background:#ffffff;
+
+  border-radius:32px;
+
+  padding:35px;
+
+  box-shadow:
+    0 30px 70px rgba(15,23,42,.12);
+
+  border:
+    1px solid rgba(255,255,255,.7);
+
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.tg-feature,
+.tg-trip-card,
+.tg-day-card,
+.tg-auth{
+
+  background:#ffffff;
+
+  border-radius:var(--tg-radius);
+
+  box-shadow:var(--tg-shadow);
+
+  transition:.35s ease;
+
+  border:
+    1px solid rgba(0,0,0,.04);
+
+}
+
+.tg-feature:hover,
+.tg-trip-card:hover,
+.tg-day-card:hover{
+
+  transform:
+    translateY(-8px);
+
+  box-shadow:var(--tg-shadow-hover);
+
+}
+
+.tg-feature{
+
+  padding:34px;
+
+  height:100%;
+
+}
+
+.tg-feature i{
+
+  width:74px;
+  height:74px;
+
+  border-radius:22px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:30px;
+
+  margin-bottom:22px;
+
+  color:#fff;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--tg-primary),
+      var(--tg-secondary)
+    );
+
+  box-shadow:
+    0 15px 30px rgba(79,70,229,.22);
+
+}
+
+.tg-feature h4{
+
+  color:#0f172a;
+
+  font-weight:800;
+
+  margin-bottom:12px;
+
+}
+
+.tg-feature p{
+
+  color:var(--tg-muted);
+
+  line-height:1.7;
+
+}
+
+/* =========================================================
+   FORM CONTROLS
+   ========================================================= */
+
+.form-control,
+.form-select{
+
+  background:#ffffff !important;
+
+  color:#111827 !important;
+
+  border:
+    2px solid #dbe4ff;
+
+  border-radius:18px;
+
+  padding:15px 18px;
+
+  font-weight:600;
+
+  transition:.25s ease;
+
+}
+
+.form-control::placeholder{
+  color:#64748b !important;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+  border-color:var(--tg-primary);
+
+  box-shadow:
+    0 0 0 .25rem rgba(79,70,229,.12);
+
+  color:#111827 !important;
+
+}
+
+/* =========================================================
+   FIX WHITE TEXT ISSUE
+   ========================================================= */
+
+input,
+textarea,
+select{
+
+  color:#111827 !important;
+
+  background:#fff !important;
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+  color:#64748b !important;
+
+}
+
+/* =========================================================
+   CHIPS
+   ========================================================= */
+
+.tg-chip{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:.5rem;
+
+  padding:.8rem 1.2rem;
+
+  border-radius:999px;
+
+  background:#ffffff;
+
+  border:
+    2px solid #dbe4ff;
+
+  color:#1e293b;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.25s ease;
+
+}
+
+.tg-chip:hover{
+
+  border-color:var(--tg-primary);
+
+  transform:translateY(-3px);
+
+}
+
+.tg-chip.active{
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--tg-primary),
+      var(--tg-secondary)
+    );
+
+  color:#fff;
+
+  border:none;
+
+  box-shadow:
+    0 12px 30px rgba(79,70,229,.22);
+
+}
+
+.tg-chip input{
+  display:none;
+}
+
+/* =========================================================
+   ITINERARY
+   ========================================================= */
+
+.tg-day-card{
+
+  position:relative;
+
+  padding:34px;
+
+  margin-bottom:30px;
+
+}
+
+.tg-day-badge{
+
+  position:absolute;
+
+  top:-15px;
+  left:24px;
+
+  padding:8px 18px;
+
+  border-radius:999px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--tg-primary),
+      var(--tg-secondary)
+    );
+
+  color:#fff;
+
+  font-weight:800;
+
+  font-size:.8rem;
+
+  box-shadow:
+    0 10px 20px rgba(79,70,229,.22);
+
+}
+
+.tg-place{
+
+  display:flex;
+
+  gap:18px;
+
+  padding:22px 0;
+
+  border-top:
+    1px dashed #dbe4ff;
+
+}
+
+.tg-place:first-of-type{
+  border-top:none;
+}
+
+.tg-place .icon{
+
+  width:58px;
+  height:58px;
+
+  border-radius:18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(79,70,229,.1),
+      rgba(6,182,212,.1)
+    );
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:var(--tg-primary);
+
+  font-size:24px;
+
+  flex-shrink:0;
+
+}
+
+.tg-tag{
+
+  display:inline-block;
+
+  margin-top:8px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#eef2ff;
+
+  color:var(--tg-primary);
+
+  font-size:.75rem;
+
+  font-weight:800;
+
+}
+
+/* =========================================================
+   PROGRESS BAR
+   ========================================================= */
+
+.tg-progress{
+
+  height:10px;
+
+  background:#e2e8f0;
+
+  border-radius:999px;
+
+  overflow:hidden;
+
+}
+
+.tg-progress > div{
+
+  height:100%;
+
+  border-radius:999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--tg-primary),
+      var(--tg-secondary),
+      var(--tg-accent)
+    );
+
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.tg-footer{
+
+  margin-top:90px;
+
+  padding:40px 0;
+
+  background:#ffffff;
+
+  border-top:
+    1px solid #e2e8f0;
+
+  color:#64748b;
+
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media(max-width:992px){
+
+  .tg-hero h1{
+    font-size:3.8rem;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .tg-hero{
+
+    padding:100px 0 140px;
+
+    text-align:center;
+
+  }
+
+  .tg-hero h1{
+    font-size:2.8rem;
+  }
+
+  .tg-search-card{
+
+    margin-top:-50px;
+
+    padding:24px;
+
+  }
+
+}
+
+@media(max-width:576px){
+
+  .tg-hero h1{
+    font-size:2.2rem;
+  }
+
+  .btn-primary{
+    width:100%;
+  }
+
+}
